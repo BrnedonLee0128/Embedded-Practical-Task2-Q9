@@ -1,0 +1,785 @@
+n:
+[   542 ms] Task 1: sent frame mask 0x18, 9 bytes
+[  1042 ms] Task 2: read 9 bytes (0 held over)
+  Frame 1 (mask 0x18, 9 bytes):
+    Soil Moisture: 82.23 %
+    Water Level: 0.68 meters
+  -> 1 frame(s) decoded
+[  1045 ms] Task 1: sent frame mask 0x1D, 15 bytes
+[  1542 ms] Task 1: sent frame mask 0x1F, 17 bytes
+[  2042 ms] Task 2: read 32 bytes (0 held over)
+  Frame 1 (mask 0x1D, 15 bytes):
+    Pressure: 1020.05 hPa
+    UV Index: 8
+    Soil Moisture: 55.57 %
+    Water Level: 1.27 meters
+  Frame 2 (mask 0x1F, 17 bytes):
+    Pressure: 1091.14 hPa
+    Noise Level: 66 dB
+    UV Index: 9
+    Soil Moisture: 39.20 %
+    Water Level: 3.28 meters
+  -> 2 frame(s) decoded
+[  2063 ms] Task 1: sent frame mask 0x13, 11 bytes
+[  2542 ms] Task 1: sent frame mask 0x1A, 11 bytes
+[  3042 ms] Task 2: read 22 bytes (0 held over)
+  Frame 1 (mask 0x13, 11 bytes):
+    Pressure: 1070.52 hPa
+    Noise Level: 57 dB
+    Water Level: 2.48 meters
+  Frame 2 (mask 0x1A, 11 bytes):
+    Noise Level: 34 dB
+    Soil Moisture: 43.62 %
+    Water Level: 0.40 meters
+  -> 2 frame(s) decoded
+[  3057 ms] Task 1: sent frame mask 0x1B, 15 bytes
+[  3542 ms] Task 1: sent frame mask 0x1B, 15 bytes
+[  4042 ms] Task 2: read 30 bytes (0 held over)
+  Frame 1 (mask 0x1B, 15 bytes):
+    Pressure: 1066.66 hPa
+    Noise Level: 45 dB
+    Soil Moisture: 95.62 %
+    Water Level: 1.43 meters
+  Frame 2 (mask 0x1B, 15 bytes):
+    Pressure: 1088.31 hPa
+    Noise Level: 63 dB
+    Soil Moisture: 57.21 %
+    Water Level: 0.74 meters
+  -> 2 frame(s) decoded
+[  4062 ms] Task 1: sent frame mask 0x18, 9 bytes
+[  4542 ms] Task 1: sent frame mask 0x1C, 11 bytes
+[  5042 ms] Task 2: read 20 bytes (0 held over)
+  Frame 1 (mask 0x18, 9 bytes):
+    Soil Moisture: 32.77 %
+    Water Level: 3.32 meters
+  Frame 2 (mask 0x1C, 11 bytes):
+    UV Index: 3
+    Soil Moisture: 47.37 %
+    Water Level: 2.36 meters
+  -> 2 frame(s) decoded
+[  5054 ms] Task 1: sent frame mask 0x1C, 11 bytes
+[  5542 ms] Task 1: sent frame mask 0x18, 9 bytes
+[  6042 ms] Task 2: read 20 bytes (0 held over)
+  Frame 1 (mask 0x1C, 11 bytes):
+    UV Index: 10
+    Soil Moisture: 38.20 %
+    Water Level: 3.22 meters
+  Frame 2 (mask 0x18, 9 bytes):
+    Soil Moisture: 47.52 %
+    Water Level: 0.35 meters
+  -> 2 frame(s) decoded
+[  6054 ms] Task 1: sent frame mask 0x12, 7 bytes
+[  6542 ms] Task 1: sent frame mask 0x13, 11 bytes
+[  7042 ms] Task 2: read 18 bytes (0 held over)
+  Frame 1 (mask 0x12, 7 bytes):
+    Noise Level: 61 dB
+    Water Level: 3.38 meters
+  Frame 2 (mask 0x13, 11 bytes):
+    Pressure: 1088.72 hPa
+    Noise Level: 77 dB
+    Water Level: 2.43 meters
+  -> 2 frame(s) decoded
+[  7055 ms] Task 1: sent frame mask 0x19, 13 bytes
+[  7542 ms] Task 1: sent frame mask 0x1E, 13 bytes
+[  8042 ms] Task 2: read 26 bytes (0 held over)
+  Frame 1 (mask 0x19, 13 bytes):
+    Pressure: 1068.62 hPa
+    Soil Moisture: 12.61 %
+    Water Level: 4.73 meters
+  Frame 2 (mask 0x1E, 13 bytes):
+    Noise Level: 88 dB
+    UV Index: 0
+    Soil Moisture: 28.67 %
+    Water Level: 0.08 meters
+  -> 2 frame(s) decoded
+[  8059 ms] Task 1: sent frame mask 0x18, 9 bytes
+[  8542 ms] Task 1: sent frame mask 0x1F, 17 bytes
+[  9042 ms] Task 2: read 26 bytes (0 held over)
+  Frame 1 (mask 0x18, 9 bytes):
+    Soil Moisture: 33.59 %
+    Water Level: 2.30 meters
+  Frame 2 (mask 0x1F, 17 bytes):
+    Pressure: 1077.07 hPa
+    Noise Level: 68 dB
+    UV Index: 4
+    Soil Moisture: 48.00 %
+    Water Level: 2.39 meters
+  -> 2 frame(s) decoded
+[  9059 ms] Task 1: sent frame mask 0x16, 9 bytes
+[  9542 ms] Task 1: sent frame mask 0x11, 9 bytes
+[ 10042 ms] Task 2: read 18 bytes (0 held over)
+  Frame 1 (mask 0x16, 9 bytes):
+    Noise Level: 30 dB
+    UV Index: 2
+    Water Level: 2.51 meters
+  Frame 2 (mask 0x11, 9 bytes):
+    Pressure: 1055.71 hPa
+    Water Level: 3.59 meters
+  -> 2 frame(s) decoded
+[ 10054 ms] Task 1: sent frame mask 0x17, 13 bytes
+[ 10542 ms] Task 1: sent frame mask 0x1B, 15 bytes
+[ 11042 ms] Task 2: read 28 bytes (0 held over)
+  Frame 1 (mask 0x17, 13 bytes):
+    Pressure: 1044.22 hPa
+    Noise Level: 77 dB
+    UV Index: 7
+    Water Level: 0.35 meters
+  Frame 2 (mask 0x1B, 15 bytes):
+    Pressure: 1033.95 hPa
+    Noise Level: 43 dB
+    Soil Moisture: 63.33 %
+    Water Level: 3.85 meters
+  -> 2 frame(s) decoded
+[ 11061 ms] Task 1: sent frame mask 0x13, 11 bytes
+[ 11542 ms] Task 1: sent frame mask 0x1E, 13 bytes
+[ 12042 ms] Task 2: read 24 bytes (0 held over)
+  Frame 1 (mask 0x13, 11 bytes):
+    Pressure: 1071.07 hPa
+    Noise Level: 93 dB
+    Water Level: 1.73 meters
+  Frame 2 (mask 0x1E, 13 bytes):
+    Noise Level: 89 dB
+    UV Index: 5
+    Soil Moisture: 66.39 %
+    Water Level: 3.45 meters
+  -> 2 frame(s) decoded
+[ 12059 ms] Task 1: sent frame mask 0x1C, 11 bytes
+[ 12542 ms] Task 1: sent frame mask 0x11, 9 bytes
+[ 13042 ms] Task 2: read 20 bytes (0 held over)
+  Frame 1 (mask 0x1C, 11 bytes):
+    UV Index: 6
+    Soil Moisture: 78.04 %
+    Water Level: 1.76 meters
+  Frame 2 (mask 0x11, 9 bytes):
+    Pressure: 1088.42 hPa
+    Water Level: 4.10 meters
+  -> 2 frame(s) decoded
+[ 13054 ms] Task 1: sent frame mask 0x14, 7 bytes
+[ 13542 ms] Task 1: sent frame mask 0x1E, 13 bytes
+[ 14042 ms] Task 2: read 20 bytes (0 held over)
+  Frame 1 (mask 0x14, 7 bytes):
+    UV Index: 0
+    Water Level: 3.50 meters
+  Frame 2 (mask 0x1E, 13 bytes):
+    Noise Level: 95 dB
+    UV Index: 1
+    Soil Moisture: 9.61 %
+    Water Level: 2.56 meters
+  -> 2 frame(s) decoded
+[ 14055 ms] Task 1: sent frame mask 0x1C, 11 bytes
+[ 14542 ms] Task 1: sent frame mask 0x16, 9 bytes
+[ 15042 ms] Task 2: read 20 bytes (0 held over)
+  Frame 1 (mask 0x1C, 11 bytes):
+    UV Index: 11
+    Soil Moisture: 84.43 %
+    Water Level: 4.52 meters
+  Frame 2 (mask 0x16, 9 bytes):
+    Noise Level: 76 dB
+    UV Index: 6
+    Water Level: 2.71 meters
+  -> 2 frame(s) decoded
+[ 15056 ms] Task 1: sent frame mask 0x18, 9 bytes
+[ 15542 ms] Task 1: sent frame mask 0x15, 11 bytes
+[ 16042 ms] Task 2: read 20 bytes (0 held over)
+  Frame 1 (mask 0x18, 9 bytes):
+    Soil Moisture: 12.17 %
+    Water Level: 1.65 meters
+  Frame 2 (mask 0x15, 11 bytes):
+    Pressure: 1073.13 hPa
+    UV Index: 10
+    Water Level: 2.30 meters
+  -> 2 frame(s) decoded
+[ 16054 ms] Task 1: sent frame mask 0x16, 9 bytes
+[ 16542 ms] Task 1: sent frame mask 0x1D, 15 bytes
+[ 17042 ms] Task 2: read 24 bytes (0 held over)
+  Frame 1 (mask 0x16, 9 bytes):
+    Noise Level: 97 dB
+    UV Index: 11
+    Water Level: 3.19 meters
+  Frame 2 (mask 0x1D, 15 bytes):
+    Pressure: 1096.08 hPa
+    UV Index: 4
+    Soil Moisture: 54.88 %
+    Water Level: 1.13 meters
+  -> 2 frame(s) decoded
+[ 17058 ms] Task 1: sent frame mask 0x1F, 17 bytes
+[ 17542 ms] Task 1: sent frame mask 0x1B, 15 bytes
+[ 18042 ms] Task 2: read 32 bytes (0 held over)
+  Frame 1 (mask 0x1F, 17 bytes):
+    Pressure: 1001.03 hPa
+    Noise Level: 53 dB
+    UV Index: 8
+    Soil Moisture: 89.06 %
+    Water Level: 3.02 meters
+  Frame 2 (mask 0x1B, 15 bytes):
+    Pressure: 1089.11 hPa
+    Noise Level: 32 dB
+    Soil Moisture: 56.01 %
+    Water Level: 0.60 meters
+  -> 2 frame(s) decoded
+[ 18063 ms] Task 1: sent frame mask 0x10, 5 bytes
+[ 18542 ms] Task 1: sent frame mask 0x1D, 15 bytes
+[ 19042 ms] Task 2: read 20 bytes (0 held over)
+  Frame 1 (mask 0x10, 5 bytes):
+    Water Level: 2.99 meters
+  Frame 2 (mask 0x1D, 15 bytes):
+    Pressure: 1037.17 hPa
+    UV Index: 2
+    Soil Moisture: 74.06 %
+    Water Level: 1.26 meters
+  -> 2 frame(s) decoded
+[ 19054 ms] Task 1: sent frame mask 0x15, 11 bytes
+[ 19542 ms] Task 1: sent frame mask 0x12, 7 bytes
+[ 20042 ms] Task 2: read 18 bytes (0 held over)
+  Frame 1 (mask 0x15, 11 bytes):
+    Pressure: 1044.61 hPa
+    UV Index: 4
+    Water Level: 1.40 meters
+  Frame 2 (mask 0x12, 7 bytes):
+    Noise Level: 74 dB
+    Water Level: 2.86 meters
+  -> 2 frame(s) decoded
+[ 20054 ms] Task 1: sent frame mask 0x1E, 13 bytes
+[ 20542 ms] Task 1: sent frame mask 0x14, 7 bytes
+[ 21042 ms] Task 2: read 20 bytes (0 held over)
+  Frame 1 (mask 0x1E, 13 bytes):
+    Noise Level: 45 dB
+    UV Index: 5
+    Soil Moisture: 57.10 %
+    Water Level: 2.90 meters
+  Frame 2 (mask 0x14, 7 bytes):
+    UV Index: 6
+    Water Level: 2.87 meters
+  -> 2 frame(s) decoded
+[ 21056 ms] Task 1: sent frame mask 0x12, 7 bytes
+[ 21542 ms] Task 1: sent frame mask 0x1E, 13 bytes
+[ 22042 ms] Task 2: read 20 bytes (0 held over)
+  Frame 1 (mask 0x12, 7 bytes):
+    Noise Level: 54 dB
+    Water Level: 2.54 meters
+  Frame 2 (mask 0x1E, 13 bytes):
+    Noise Level: 33 dB
+    UV Index: 5
+    Soil Moisture: 18.88 %
+    Water Level: 4.21 meters
+  -> 2 frame(s) decoded
+[ 22056 ms] Task 1: sent frame mask 0x14, 7 bytes
+[ 22542 ms] Task 1: sent frame mask 0x18, 9 bytes
+[ 23042 ms] Task 2: read 16 bytes (0 held over)
+  Frame 1 (mask 0x14, 7 bytes):
+    UV Index: 8
+    Water Level: 4.77 meters
+  Frame 2 (mask 0x18, 9 bytes):
+    Soil Moisture: 68.65 %
+    Water Level: 4.55 meters
+  -> 2 frame(s) decoded
+[ 23052 ms] Task 1: sent frame mask 0x13, 11 bytes
+[ 23542 ms] Task 1: sent frame mask 0x1B, 15 bytes
+[ 24042 ms] Task 2: read 26 bytes (0 held over)
+  Frame 1 (mask 0x13, 11 bytes):
+    Pressure: 1074.36 hPa
+    Noise Level: 87 dB
+    Water Level: 1.37 meters
+  Frame 2 (mask 0x1B, 15 bytes):
+    Pressure: 1015.32 hPa
+    Noise Level: 90 dB
+    Soil Moisture: 84.03 %
+    Water Level: 3.02 meters
+  -> 2 frame(s) decoded
+[ 24059 ms] Task 1: sent frame mask 0x1D, 15 bytes
+[ 24542 ms] Task 1: sent frame mask 0x12, 7 bytes
+[ 25042 ms] Task 2: read 22 bytes (0 held over)
+  Frame 1 (mask 0x1D, 15 bytes):
+    Pressure: 1037.09 hPa
+    UV Index: 2
+    Soil Moisture: 3.13 %
+    Water Level: 2.24 meters
+  Frame 2 (mask 0x12, 7 bytes):
+    Noise Level: 71 dB
+    Water Level: 1.15 meters
+  -> 2 frame(s) decoded
+[ 25056 ms] Task 1: sent frame mask 0x14, 7 bytes
+[ 25542 ms] Task 1: sent frame mask 0x12, 7 bytes
+[ 26042 ms] Task 2: read 14 bytes (0 held over)
+  Frame 1 (mask 0x14, 7 bytes):
+    UV Index: 1
+    Water Level: 4.74 meters
+  Frame 2 (mask 0x12, 7 bytes):
+    Noise Level: 56 dB
+    Water Level: 1.04 meters
+  -> 2 frame(s) decoded
+[ 26052 ms] Task 1: sent frame mask 0x11, 9 bytes
+[ 26542 ms] Task 1: sent frame mask 0x14, 7 bytes
+[ 27042 ms] Task 2: read 16 bytes (0 held over)
+  Frame 1 (mask 0x11, 9 bytes):
+    Pressure: 1034.70 hPa
+    Water Level: 2.83 meters
+  Frame 2 (mask 0x14, 7 bytes):
+    UV Index: 5
+    Water Level: 0.43 meters
+  -> 2 frame(s) decoded
+[ 27052 ms] Task 1: sent frame mask 0x13, 11 bytes
+[ 27542 ms] Task 1: sent frame mask 0x17, 13 bytes
+[ 28042 ms] Task 2: read 24 bytes (0 held over)
+  Frame 1 (mask 0x13, 11 bytes):
+    Pressure: 1020.55 hPa
+    Noise Level: 46 dB
+    Water Level: 3.43 meters
+  Frame 2 (mask 0x17, 13 bytes):
+    Pressure: 1061.87 hPa
+    Noise Level: 67 dB
+    UV Index: 11
+    Water Level: 1.02 meters
+  -> 2 frame(s) decoded
+[ 28059 ms] Task 1: sent frame mask 0x1F, 17 bytes
+[ 28542 ms] Task 1: sent frame mask 0x11, 9 bytes
+[ 29042 ms] Task 2: read 26 bytes (0 held over)
+  Frame 1 (mask 0x1F, 17 bytes):
+    Pressure: 1044.70 hPa
+    Noise Level: 71 dB
+    UV Index: 2
+    Soil Moisture: 49.96 %
+    Water Level: 2.16 meters
+  Frame 2 (mask 0x11, 9 bytes):
+    Pressure: 1032.61 hPa
+    Water Level: 4.52 meters
+  -> 2 frame(s) decoded
+[ 29059 ms] Task 1: sent frame mask 0x10, 5 bytes
+[ 29542 ms] Task 1: sent frame mask 0x1B, 15 bytes
+[ 30042 ms] Task 2: read 20 bytes (0 held over)
+  Frame 1 (mask 0x10, 5 bytes):
+    Water Level: 0.28 meters
+  Frame 2 (mask 0x1B, 15 bytes):
+    Pressure: 1080.99 hPa
+    Noise Level: 72 dB
+    Soil Moisture: 84.09 %
+    Water Level: 0.51 meters
+  -> 2 frame(s) decoded
+[ 30055 ms] Task 1: sent frame mask 0x1B, 15 bytes
+[ 30542 ms] Task 1: sent frame mask 0x1E, 13 bytes
+[ 31042 ms] Task 2: read 28 bytes (0 held over)
+  Frame 1 (mask 0x1B, 15 bytes):
+    Pressure: 1029.07 hPa
+    Noise Level: 78 dB
+    Soil Moisture: 61.89 %
+    Water Level: 1.53 meters
+  Frame 2 (mask 0x1E, 13 bytes):
+    Noise Level: 67 dB
+    UV Index: 4
+    Soil Moisture: 77.34 %
+    Water Level: 1.79 meters
+  -> 2 frame(s) decoded
+[ 31061 ms] Task 1: sent frame mask 0x12, 7 bytes
+[ 31542 ms] Task 1: sent frame mask 0x16, 9 bytes
+[ 32042 ms] Task 2: read 16 bytes (0 held over)
+  Frame 1 (mask 0x12, 7 bytes):
+    Noise Level: 72 dB
+    Water Level: 1.52 meters
+  Frame 2 (mask 0x16, 9 bytes):
+    Noise Level: 69 dB
+    UV Index: 7
+    Water Level: 1.47 meters
+  -> 2 frame(s) decoded
+[ 32054 ms] Task 1: sent frame mask 0x11, 9 bytes
+[ 32542 ms] Task 1: sent frame mask 0x1E, 13 bytes
+[ 33042 ms] Task 2: read 22 bytes (0 held over)
+  Frame 1 (mask 0x11, 9 bytes):
+    Pressure: 1044.92 hPa
+    Water Level: 1.87 meters
+  Frame 2 (mask 0x1E, 13 bytes):
+    Noise Level: 84 dB
+    UV Index: 3
+    Soil Moisture: 89.22 %
+    Water Level: 1.48 meters
+  -> 2 frame(s) decoded
+[ 33056 ms] Task 1: sent frame mask 0x10, 5 bytes
+[ 33542 ms] Task 1: sent frame mask 0x12, 7 bytes
+[ 34042 ms] Task 2: read 12 bytes (0 held over)
+  Frame 1 (mask 0x10, 5 bytes):
+    Water Level: 4.19 meters
+  Frame 2 (mask 0x12, 7 bytes):
+    Noise Level: 31 dB
+    Water Level: 2.08 meters
+  -> 2 frame(s) decoded
+[ 34050 ms] Task 1: sent frame mask 0x1B, 15 bytes
+[ 34542 ms] Task 1: sent frame mask 0x18, 9 bytes
+[ 35042 ms] Task 2: read 24 bytes (0 held over)
+  Frame 1 (mask 0x1B, 15 bytes):
+    Pressure: 1014.03 hPa
+    Noise Level: 55 dB
+    Soil Moisture: 13.55 %
+    Water Level: 1.16 meters
+  Frame 2 (mask 0x18, 9 bytes):
+    Soil Moisture: 45.13 %
+    Water Level: 0.12 meters
+  -> 2 frame(s) decoded
+[ 35057 ms] Task 1: sent frame mask 0x17, 13 bytes
+[ 35542 ms] Task 1: sent frame mask 0x16, 9 bytes
+[ 36042 ms] Task 2: read 22 bytes (0 held over)
+  Frame 1 (mask 0x17, 13 bytes):
+    Pressure: 1098.10 hPa
+    Noise Level: 75 dB
+    UV Index: 6
+    Water Level: 3.32 meters
+  Frame 2 (mask 0x16, 9 bytes):
+    Noise Level: 80 dB
+    UV Index: 1
+    Water Level: 3.18 meters
+  -> 2 frame(s) decoded
+[ 36058 ms] Task 1: sent frame mask 0x1F, 17 bytes
+[ 36542 ms] Task 1: sent frame mask 0x19, 13 bytes
+[ 37042 ms] Task 2: read 30 bytes (0 held over)
+  Frame 1 (mask 0x1F, 17 bytes):
+    Pressure: 1088.05 hPa
+    Noise Level: 66 dB
+    UV Index: 9
+    Soil Moisture: 4.57 %
+    Water Level: 1.46 meters
+  Frame 2 (mask 0x19, 13 bytes):
+    Pressure: 1018.33 hPa
+    Soil Moisture: 21.16 %
+    Water Level: 4.98 meters
+  -> 2 frame(s) decoded
+[ 37061 ms] Task 1: sent frame mask 0x1B, 15 bytes
+[ 37542 ms] Task 1: sent frame mask 0x19, 13 bytes
+[ 38042 ms] Task 2: read 28 bytes (0 held over)
+  Frame 1 (mask 0x1B, 15 bytes):
+    Pressure: 1025.48 hPa
+    Noise Level: 81 dB
+    Soil Moisture: 60.74 %
+    Water Level: 1.09 meters
+  Frame 2 (mask 0x19, 13 bytes):
+    Pressure: 1093.82 hPa
+    Soil Moisture: 7.15 %
+    Water Level: 0.32 meters
+  -> 2 frame(s) decoded
+[ 38060 ms] Task 1: sent frame mask 0x15, 11 bytes
+[ 38542 ms] Task 1: sent frame mask 0x1E, 13 bytes
+[ 39042 ms] Task 2: read 24 bytes (0 held over)
+  Frame 1 (mask 0x15, 11 bytes):
+    Pressure: 1056.06 hPa
+    UV Index: 2
+    Water Level: 4.85 meters
+  Frame 2 (mask 0x1E, 13 bytes):
+    Noise Level: 66 dB
+    UV Index: 2
+    Soil Moisture: 2.92 %
+    Water Level: 3.20 meters
+  -> 2 frame(s) decoded
+[ 39058 ms] Task 1: sent frame mask 0x1F, 17 bytes
+[ 39542 ms] Task 1: sent frame mask 0x18, 9 bytes
+[ 40042 ms] Task 2: read 26 bytes (0 held over)
+  Frame 1 (mask 0x1F, 17 bytes):
+    Pressure: 1079.94 hPa
+    Noise Level: 49 dB
+    UV Index: 0
+    Soil Moisture: 3.40 %
+    Water Level: 0.04 meters
+  Frame 2 (mask 0x18, 9 bytes):
+    Soil Moisture: 8.68 %
+    Water Level: 1.57 meters
+  -> 2 frame(s) decoded
+[ 40059 ms] Task 1: sent frame mask 0x1A, 11 bytes
+[ 40542 ms] Task 1: sent frame mask 0x1E, 13 bytes
+[ 41042 ms] Task 2: read 24 bytes (0 held over)
+  Frame 1 (mask 0x1A, 11 bytes):
+    Noise Level: 89 dB
+    Soil Moisture: 93.31 %
+    Water Level: 2.19 meters
+  Frame 2 (mask 0x1E, 13 bytes):
+    Noise Level: 97 dB
+    UV Index: 8
+    Soil Moisture: 8.21 %
+    Water Level: 3.36 meters
+  -> 2 frame(s) decoded
+[ 41059 ms] Task 1: sent frame mask 0x1A, 11 bytes
+[ 41542 ms] Task 1: sent frame mask 0x11, 9 bytes
+[ 42042 ms] Task 2: read 20 bytes (0 held over)
+  Frame 1 (mask 0x1A, 11 bytes):
+    Noise Level: 42 dB
+    Soil Moisture: 18.70 %
+    Water Level: 4.28 meters
+  Frame 2 (mask 0x11, 9 bytes):
+    Pressure: 1030.49 hPa
+    Water Level: 4.32 meters
+  -> 2 frame(s) decoded
+[ 42055 ms] Task 1: sent frame mask 0x1F, 17 bytes
+[ 42542 ms] Task 1: sent frame mask 0x18, 9 bytes
+[ 43042 ms] Task 2: read 26 bytes (0 held over)
+  Frame 1 (mask 0x1F, 17 bytes):
+    Pressure: 1052.10 hPa
+    Noise Level: 52 dB
+    UV Index: 10
+    Soil Moisture: 93.35 %
+    Water Level: 4.95 meters
+  Frame 2 (mask 0x18, 9 bytes):
+    Soil Moisture: 18.94 %
+    Water Level: 4.71 meters
+  -> 2 frame(s) decoded
+[ 43059 ms] Task 1: sent frame mask 0x17, 13 bytes
+[ 43542 ms] Task 1: sent frame mask 0x14, 7 bytes
+[ 44042 ms] Task 2: read 20 bytes (0 held over)
+  Frame 1 (mask 0x17, 13 bytes):
+    Pressure: 1031.30 hPa
+    Noise Level: 75 dB
+    UV Index: 3
+    Water Level: 4.68 meters
+  Frame 2 (mask 0x14, 7 bytes):
+    UV Index: 6
+    Water Level: 4.87 meters
+  -> 2 frame(s) decoded
+[ 44055 ms] Task 1: sent frame mask 0x11, 9 bytes
+[ 44542 ms] Task 1: sent frame mask 0x1D, 15 bytes
+[ 45042 ms] Task 2: read 24 bytes (0 held over)
+  Frame 1 (mask 0x11, 9 bytes):
+    Pressure: 1059.60 hPa
+    Water Level: 3.96 meters
+  Frame 2 (mask 0x1D, 15 bytes):
+    Pressure: 1052.65 hPa
+    UV Index: 9
+    Soil Moisture: 3.86 %
+    Water Level: 3.94 meters
+  -> 2 frame(s) decoded
+[ 45057 ms] Task 1: sent frame mask 0x19, 13 bytes
+[ 45542 ms] Task 1: sent frame mask 0x18, 9 bytes
+[ 46042 ms] Task 2: read 22 bytes (0 held over)
+  Frame 1 (mask 0x19, 13 bytes):
+    Pressure: 1047.69 hPa
+    Soil Moisture: 60.93 %
+    Water Level: 3.41 meters
+  Frame 2 (mask 0x18, 9 bytes):
+    Soil Moisture: 43.03 %
+    Water Level: 0.54 meters
+  -> 2 frame(s) decoded
+[ 46055 ms] Task 1: sent frame mask 0x1E, 13 bytes
+[ 46542 ms] Task 1: sent frame mask 0x1C, 11 bytes
+[ 47042 ms] Task 2: read 24 bytes (0 held over)
+  Frame 1 (mask 0x1E, 13 bytes):
+    Noise Level: 48 dB
+    UV Index: 9
+    Soil Moisture: 30.67 %
+    Water Level: 3.76 meters
+  Frame 2 (mask 0x1C, 11 bytes):
+    UV Index: 5
+    Soil Moisture: 40.55 %
+    Water Level: 4.35 meters
+  -> 2 frame(s) decoded
+[ 47058 ms] Task 1: sent frame mask 0x1B, 15 bytes
+[ 47542 ms] Task 1: sent frame mask 0x19, 13 bytes
+[ 48042 ms] Task 2: read 28 bytes (0 held over)
+  Frame 1 (mask 0x1B, 15 bytes):
+    Pressure: 1044.66 hPa
+    Noise Level: 95 dB
+    Soil Moisture: 77.40 %
+    Water Level: 4.10 meters
+  Frame 2 (mask 0x19, 13 bytes):
+    Pressure: 1044.34 hPa
+    Soil Moisture: 44.90 %
+    Water Level: 4.15 meters
+  -> 2 frame(s) decoded
+[ 48060 ms] Task 1: sent frame mask 0x1D, 15 bytes
+[ 48542 ms] Task 1: sent frame mask 0x15, 11 bytes
+[ 49042 ms] Task 2: read 26 bytes (0 held over)
+  Frame 1 (mask 0x1D, 15 bytes):
+    Pressure: 1098.17 hPa
+    UV Index: 4
+    Soil Moisture: 68.34 %
+    Water Level: 4.56 meters
+  Frame 2 (mask 0x15, 11 bytes):
+    Pressure: 1000.23 hPa
+    UV Index: 10
+    Water Level: 0.93 meters
+  -> 2 frame(s) decoded
+[ 49058 ms] Task 1: sent frame mask 0x19, 13 bytes
+[ 49542 ms] Task 1: sent frame mask 0x18, 9 bytes
+[ 50042 ms] Task 2: read 22 bytes (0 held over)
+  Frame 1 (mask 0x19, 13 bytes):
+    Pressure: 1035.32 hPa
+    Soil Moisture: 72.17 %
+    Water Level: 0.03 meters
+  Frame 2 (mask 0x18, 9 bytes):
+    Soil Moisture: 8.65 %
+    Water Level: 0.44 meters
+  -> 2 frame(s) decoded
+[ 50055 ms] Task 1: sent frame mask 0x1F, 17 bytes
+[ 50542 ms] Task 1: sent frame mask 0x16, 9 bytes
+[ 51042 ms] Task 2: read 26 bytes (0 held over)
+  Frame 1 (mask 0x1F, 17 bytes):
+    Pressure: 1084.13 hPa
+    Noise Level: 75 dB
+    UV Index: 7
+    Soil Moisture: 83.18 %
+    Water Level: 2.67 meters
+  Frame 2 (mask 0x16, 9 bytes):
+    Noise Level: 41 dB
+    UV Index: 10
+    Water Level: 4.54 meters
+  -> 2 frame(s) decoded
+[ 51060 ms] Task 1: sent frame mask 0x1B, 15 bytes
+[ 51542 ms] Task 1: sent frame mask 0x1E, 13 bytes
+[ 52042 ms] Task 2: read 28 bytes (0 held over)
+  Frame 1 (mask 0x1B, 15 bytes):
+    Pressure: 1014.50 hPa
+    Noise Level: 79 dB
+    Soil Moisture: 29.00 %
+    Water Level: 3.37 meters
+  Frame 2 (mask 0x1E, 13 bytes):
+    Noise Level: 94 dB
+    UV Index: 6
+    Soil Moisture: 67.23 %
+    Water Level: 1.95 meters
+  -> 2 frame(s) decoded
+[ 52061 ms] Task 1: sent frame mask 0x18, 9 bytes
+[ 52542 ms] Task 1: sent frame mask 0x1E, 13 bytes
+[ 53042 ms] Task 2: read 22 bytes (0 held over)
+  Frame 1 (mask 0x18, 9 bytes):
+    Soil Moisture: 72.53 %
+    Water Level: 1.97 meters
+  Frame 2 (mask 0x1E, 13 bytes):
+    Noise Level: 52 dB
+    UV Index: 11
+    Soil Moisture: 16.92 %
+    Water Level: 0.07 meters
+  -> 2 frame(s) decoded
+[ 53057 ms] Task 1: sent frame mask 0x1C, 11 bytes
+[ 53542 ms] Task 1: sent frame mask 0x1A, 11 bytes
+[ 54042 ms] Task 2: read 22 bytes (0 held over)
+  Frame 1 (mask 0x1C, 11 bytes):
+    UV Index: 2
+    Soil Moisture: 61.23 %
+    Water Level: 3.88 meters
+  Frame 2 (mask 0x1A, 11 bytes):
+    Noise Level: 39 dB
+    Soil Moisture: 72.38 %
+    Water Level: 3.11 meters
+  -> 2 frame(s) decoded
+[ 54057 ms] Task 1: sent frame mask 0x1A, 11 bytes
+[ 54542 ms] Task 1: sent frame mask 0x16, 9 bytes
+[ 55042 ms] Task 2: read 20 bytes (0 held over)
+  Frame 1 (mask 0x1A, 11 bytes):
+    Noise Level: 78 dB
+    Soil Moisture: 60.44 %
+    Water Level: 4.71 meters
+  Frame 2 (mask 0x16, 9 bytes):
+    Noise Level: 45 dB
+    UV Index: 7
+    Water Level: 0.70 meters
+  -> 2 frame(s) decoded
+[ 55056 ms] Task 1: sent frame mask 0x11, 9 bytes
+[ 55542 ms] Task 1: sent frame mask 0x16, 9 bytes
+[ 56042 ms] Task 2: read 18 bytes (0 held over)
+  Frame 1 (mask 0x11, 9 bytes):
+    Pressure: 1046.21 hPa
+    Water Level: 3.22 meters
+  Frame 2 (mask 0x16, 9 bytes):
+    Noise Level: 70 dB
+    UV Index: 7
+    Water Level: 4.05 meters
+  -> 2 frame(s) decoded
+[ 56054 ms] Task 1: sent frame mask 0x19, 13 bytes
+[ 56542 ms] Task 1: sent frame mask 0x16, 9 bytes
+[ 57042 ms] Task 2: read 22 bytes (0 held over)
+  Frame 1 (mask 0x19, 13 bytes):
+    Pressure: 1093.56 hPa
+    Soil Moisture: 5.25 %
+    Water Level: 1.98 meters
+  Frame 2 (mask 0x16, 9 bytes):
+    Noise Level: 39 dB
+    UV Index: 3
+    Water Level: 1.12 meters
+  -> 2 frame(s) decoded
+[ 57056 ms] Task 1: sent frame mask 0x13, 11 bytes
+[ 57542 ms] Task 1: sent frame mask 0x1E, 13 bytes
+[ 58042 ms] Task 2: read 24 bytes (0 held over)
+  Frame 1 (mask 0x13, 11 bytes):
+    Pressure: 1032.98 hPa
+    Noise Level: 68 dB
+    Water Level: 0.43 meters
+  Frame 2 (mask 0x1E, 13 bytes):
+    Noise Level: 40 dB
+    UV Index: 6
+    Soil Moisture: 32.86 %
+    Water Level: 0.58 meters
+  -> 2 frame(s) decoded
+[ 58059 ms] Task 1: sent frame mask 0x14, 7 bytes
+[ 58542 ms] Task 1: sent frame mask 0x12, 7 bytes
+[ 59042 ms] Task 2: read 14 bytes (0 held over)
+  Frame 1 (mask 0x14, 7 bytes):
+    UV Index: 2
+    Water Level: 1.03 meters
+  Frame 2 (mask 0x12, 7 bytes):
+    Noise Level: 35 dB
+    Water Level: 4.83 meters
+  -> 2 frame(s) decoded
+[ 59052 ms] Task 1: sent frame mask 0x1F, 17 bytes
+[ 59542 ms] Task 1: sent frame mask 0x1C, 11 bytes
+[ 60042 ms] Task 2: read 28 bytes (0 held over)
+  Frame 1 (mask 0x1F, 17 bytes):
+    Pressure: 1014.22 hPa
+    Noise Level: 48 dB
+    UV Index: 5
+    Soil Moisture: 54.39 %
+    Water Level: 3.38 meters
+  Frame 2 (mask 0x1C, 11 bytes):
+    UV Index: 4
+    Soil Moisture: 58.91 %
+    Water Level: 3.27 meters
+  -> 2 frame(s) decoded
+[ 60060 ms] Task 1: sent frame mask 0x14, 7 bytes
+[ 60542 ms] Task 1: sent frame mask 0x10, 5 bytes
+[ 61042 ms] Task 2: read 12 bytes (0 held over)
+  Frame 1 (mask 0x14, 7 bytes):
+    UV Index: 4
+    Water Level: 2.09 meters
+  Frame 2 (mask 0x10, 5 bytes):
+    Water Level: 0.98 meters
+  -> 2 frame(s) decoded
+[ 61049 ms] Task 1: sent frame mask 0x1D, 15 bytes
+[ 61542 ms] Task 1: sent frame mask 0x19, 13 bytes
+[ 62042 ms] Task 2: read 28 bytes (0 held over)
+  Frame 1 (mask 0x1D, 15 bytes):
+    Pressure: 1044.18 hPa
+    UV Index: 5
+    Soil Moisture: 46.83 %
+    Water Level: 1.38 meters
+  Frame 2 (mask 0x19, 13 bytes):
+    Pressure: 1076.87 hPa
+    Soil Moisture: 56.07 %
+    Water Level: 1.13 meters
+  -> 2 frame(s) decoded
+[ 62059 ms] Task 1: sent frame mask 0x1B, 15 bytes
+[ 62542 ms] Task 1: sent frame mask 0x10, 5 bytes
+[ 63042 ms] Task 2: read 20 bytes (0 held over)
+  Frame 1 (mask 0x1B, 15 bytes):
+    Pressure: 1069.16 hPa
+    Noise Level: 39 dB
+    Soil Moisture: 66.66 %
+    Water Level: 0.04 meters
+  Frame 2 (mask 0x10, 5 bytes):
+    Water Level: 4.42 meters
+  -> 2 frame(s) decoded
+[ 63055 ms] Task 1: sent frame mask 0x1E, 13 bytes
+[ 63542 ms] Task 1: sent frame mask 0x1D, 15 bytes
+[ 64042 ms] Task 2: read 28 bytes (0 held over)
+  Frame 1 (mask 0x1E, 13 bytes):
+    Noise Level: 97 dB
+    UV Index: 9
+    Soil Moisture: 75.50 %
+    Water Level: 2.70 meters
+  Frame 2 (mask 0x1D, 15 bytes):
+    Pressure: 1044.79 hPa
+    UV Index: 10
+    Soil Moisture: 22.43 %
+    Water Level: 4.80 meters
+  -> 2 frame(s) decoded
+[ 64060 ms] Task 1: sent frame mask 0x12, 7 bytes
+[ 64542 ms] Task 1: sent frame mask 0x11, 9 bytes
+[ 65042 ms] Task 2: read 16 bytes (0 held over)
+  Frame 1 (mask 0x12, 7 bytes):
+    Noise Level: 72 dB
+    Water Level: 2.77 meters
+  Frame 2 (mask 0x11, 9 bytes):
+    Pressure: 1060.23 hPa
+    Water Level: 2.50 meters
+  -> 2 frame(s) decoded
+[ 65052 ms] Task 1: sent frame mask 0x17, 13 bytes
